@@ -138,7 +138,7 @@ function W(e, t) {
     })
   }
 }
-function G({ embedded: e = false }) {
+function G({ embedded: e = false }) { let t = z; 
   let { t: f } = E(),
     h = p(e => e.ids),
     b = p(e => e.job),
@@ -424,7 +424,7 @@ function G({ embedded: e = false }) {
     ]
   })
 }
-function K({ track: e, order: t, onToggle: n }) {
+function K({ track: e, order: t, onToggle: n }) { let r = z; 
   let i = t >= 0;
   return (0, P.jsxs)("button", {
     type: "button",
@@ -459,3 +459,8 @@ function K({ track: e, order: t, onToggle: n }) {
   })
 }
 export { G as default };
+
+
+// ---- restored string decoders (copied from original bundle) ----
+function z(e,t){let n=R();return z=function(e,t){return e-=401,n[e]},z(e,t)}
+function R(){let e=`ui.tap_songs_in_the_order_you,downloads,title,target,outline,includes,span,ui.clear_search,ui.playing_next,ui.shuffle,getTrack,click,ui.search_downloads,block truncate text-[12px] text-text-tertiary,durationMs,!h-[34px] px-[14px] flex items-center gap-[6px] !text-[13px],playTrack,all,song,coverUrl,sort,remove-download,playNext,div,flex flex-wrap items-center gap-[7px],input,button,importFiles,next,add-to-queue, min · plays offline,bg-white/10,h-full w-full overflow-y-auto overflow-x-hidden,padStart,ui.import_your_own_audio_files,flex shrink-0 cursor-pointer items-center border-none bg-transparent p-0 text-text-tertiary hover:text-text-primary,ui.add_to_queue,mt-[28px] flex flex-col items-center gap-[10px] px-[12px] text-center,m-0 text-[14px] text-text-tertiary,ui.downloads,remove,Escape,hidden,flex w-full items-center gap-[12px] rounded-[8px] border-none px-[8px] py-[6px] text-left ,play,bg-transparent,rename,then,!h-[38px] !rounded-full px-[12px] flex items-center justify-center gap-[6px] !text-[13.5px] !font-[500] text-text-primary,activeQuery,files,ui.play_next,ZWIFT,artists,checkmark,job,filter,mb-[10px] !h-[38px] w-full max-w-[420px] rounded-lg border-border-primary bg-bg-elevated,h-[40px] w-[40px] shrink-0 rounded-md object-cover,file,!h-[34px] px-[12px] flex items-center gap-[6px] !text-[13px] text-text-primary,value,failed,ui.queue, · downloading ,ui.play_these,bg-emerald-500 text-black,songs,getState,w-full,ui.cancel,ui.download_a_playlist_an_album_or, · ,ui.remove_download,setQuery,ui.play_all,finally,forEach,currentTrack,indexOf,matches,m-0 text-[13px] text-text-tertiary,key,h-[16px] w-[16px] animate-spin rounded-full border-2 border-text-tertiary border-t-text-primary,m-0 text-[17px] font-[600] text-text-primary,ui.no_downloads_yet,!h-[38px] !w-[38px] !rounded-full shrink-0 !p-0 flex items-center justify-center text-text-primary,preventDefault,kd-page-title m-0 text-[28px] font-[700] text-text-primary,query,openAddToPlaylist,addToQueue,flex flex-col,ZGoPa,length,flex flex-col gap-[4px],mt-[6px] !h-[38px] !rounded-full px-[16px] flex items-center gap-[6px] !text-[14px] !font-[500] text-text-primary,pt-[24px],current,flex h-[24px] w-[24px] shrink-0 items-center justify-center rounded-full text-[12px] font-[600] ,clearQueue,px-8 ,ui.add_to_playlist,floor,get,add-to-playlist,ids,ui.added_to_queue,block truncate text-[14px] text-text-primary,img,nBNED,total,done,mr-auto text-[13.5px] text-text-secondary,round,play-next, songs,flex h-[64px] w-[64px] items-center justify-center rounded-full bg-bg-elevated text-text-secondary,reverse,savedAt,map,ui.import_audio_files,m-0 max-w-[300px] text-[14px] leading-[1.45] text-text-tertiary, pb-[24px] flex flex-col gap-[16px],playShuffled,h-[40px] w-[40px] shrink-0 rounded-md bg-white/10,border border-border-primary text-transparent,pt-[8px],min-w-0,ui.rename,sticky bottom-0 z-10 flex flex-wrap items-center gap-[8px] border-t border-border-primary bg-bg-primary/95 px-8 py-[12px] backdrop-blur,reduce,AnjgH,end,!h-[38px] !rounded-full px-[16px] flex items-center justify-center gap-[6px] !text-[14px] !font-[600]`.split(`,`);return R=function(){return e},R()}

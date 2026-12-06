@@ -107,7 +107,7 @@ var E = [
   "Friday",
   "Saturday"
 ];
-function D(e) {
+function D(e) { let t = O; 
   let n = e.byHour.indexOf(Math.max(...e.byHour)),
     r = E[e.byWeekday.indexOf(Math.max(...e.byWeekday))],
     i = e => `` + (e % 12 == 0 ? 12 : e % 12) + (e < 12 ? `am` : `pm`),
@@ -713,7 +713,7 @@ var Y = [
 function Q(e) {
   return `` + (e % 12 == 0 ? 12 : e % 12) + (e < 12 ? `am` : `pm`)
 }
-function ee({ byHour: e }) {
+function ee({ byHour: e }) { let t = Z; 
   let { t: n } = d(),
     [r, i] = (0, v.useState)(null),
     a = Math.max(1, ...e),
@@ -773,7 +773,7 @@ function ee({ byHour: e }) {
     ]
   })
 }
-function te({ buckets: e, unit: t }) {
+function te({ buckets: e, unit: t }) { let n = Z; 
   let { t: r } = d(), [i, a] = (0, v.useState)(null);
   if (e.length === 0) return null;
   let o = Math.max(1, ...e.map(e => e.minutes)),
@@ -826,7 +826,7 @@ function te({ buckets: e, unit: t }) {
     ]
   })
 }
-function ne({ embedded: e = false }) {
+function ne({ embedded: e = false }) { let t = Z; 
   let { t: a } = d(),
     o = s(),
     { items: l, loaded: u, error: m } = G(),
@@ -1202,3 +1202,10 @@ function $({ icon: e, label: t, value: n }) {
   })
 }
 export { ne as default };
+
+
+// ---- restored string decoders (copied from original bundle) ----
+function Z(e,t){let n=J();return Z=function(e,t){return e-=276,n[e]},Z(e,t)}
+function J(){let e=[`indexOf`,`ui.on_average`,`text-[14px]`,`ui.put_on_repeat_the_most`,`relative h-[96px] w-[96px] shrink-0 overflow-hidden rounded-full bg-border-alpha-14 ring-[3px] ring-fuchsia-500/70`,`h-[44px] w-[44px]`,`#0f766e`,`grid grid-cols-1 sm:grid-cols-2 gap-[10px]`,` pb-[40px] flex flex-col gap-[22px] max-w-[760px]`,`ui.minutes_listened_by_hour_of_day`,`ui.all_time`,`flex flex-col items-center gap-[10px] py-[60px] text-text-secondary`,`flex items-baseline justify-between gap-[12px]`,`div`,`flex h-[120px] items-end gap-[2px]`,`truncate text-[26px] font-[900] leading-tight tracking-tight`,`ui.couldnt_load_your_history`,`playTrack`,`absolute bottom-[2px] left-[2px] flex h-[22px] min-w-[22px] items-center justify-center rounded-full bg-black/70 px-[5px] text-[11px] font-[800] text-white`,` on average`,`bg-gradient-to-t from-fuchsia-500 to-amber-300`,`truncate text-[14px] font-[600] text-text-primary`,` plays so far`,`ui.when_you_listen`,`ui.period_6_months`,`relative h-[76px] w-[76px] overflow-hidden rounded-full bg-border-alpha-14`,`#10b981`,`m-0 text-[13px] text-text-tertiary`,`text-[12px] font-[700] uppercase tracking-[0.1em] text-amber-300`,`#fbbf24`,`ui.minutes_listened_over_time`,`coverUrl`,`var(--font-inter), sans-serif`,`truncate text-[14px] text-white/80`,`ui.period_year`,`text-[12px] font-[700] uppercase tracking-[0.08em] text-fuchsia-400`,`toLocaleString`,`96px`,`longestStreakDays`,`round`,`span`,`year`,`repeat`,`6am`,`m-0 text-[14px]`,`byHour`,`streak`,`bg-transparent px-[8px] py-[8px]`,`rounded-3xl bg-bg-panel p-[18px]`,`join`,`label`,`skips`,`ui.fun_facts`,`text-[17px] font-[800] text-text-primary`,` min a day · `,`plays`,` · `,`ui.nothing_played_in_this_period_yet`,`ui.skipped_the_most`,`all`,`w-full truncate text-center text-[12px] font-[600] text-text-primary`,` min`,`block w-full rounded-t-[3px] transition-colors `,`flex min-w-0 flex-1 flex-col`,`bg-gradient-to-t from-sky-500/70 to-sky-300/70`,`flex h-[96px] items-end gap-[2px]`,` plays`,`time`,`name`,`ui.your_listening_wrapped_up`,`flex min-w-0 flex-col`,`relative shrink-0 overflow-hidden rounded-lg bg-border-alpha-14 `,`firstSong`,`object-cover`,`w-[24px] shrink-0 text-center font-[800] tabular-nums `,`6pm`,`skip`,`64px`,`#0ea5e9`,` times`,` extra loops`,`songs`,`flex flex-col gap-[10px]`,`m-0 text-[20px] font-[800] text-text-primary`,`ui.top_songs`,`text-text-primary tabular-nums`,`map`,`text-[12px] text-text-tertiary`,`topArtists`,`flex items-center justify-between`,`uniqueArtists`,`relative flex min-h-[170px] flex-col justify-end overflow-hidden rounded-3xl border-none p-[18px] text-left text-white transition-transform duration-150 active:scale-[0.98]`,`11pm`,`daysCovered`,`mostSkipped`,`pt-[4px]`,`/artist?id=`,`flex h-full flex-1 items-end border-none bg-transparent p-0 cursor-pointer`,`ui.your_stats`,`ui.your_1_song`,`length`,`#f97316`,`flex flex-col gap-[12px]`,`img`,`truncate text-[22px] font-[800] text-text-primary`,`bg-gradient-to-t from-sky-500 to-emerald-300`,`flex items-baseline justify-between text-[12px]`,`flex items-center gap-[12px] rounded-2xl bg-bg-panel p-[12px] min-w-0`,`ui.longest_streak`,`ui.top_artists`,`text-text-secondary`,`mostReplayed`,`76px`,`topSongs`,`ui.reading_your_history`,`bg-white/20`,`flex items-center gap-[16px] rounded-3xl bg-bg-panel p-[16px] border-none text-left cursor-pointer`,`relative flex flex-col gap-[3px]`,`flex w-[84px] shrink-0 flex-col items-center gap-[6px] border-none bg-transparent p-0 cursor-pointer`,`text-[16px]`,` min a `,`#f43f5e`,`uniqueSongs`,`loops`,`flex w-full items-center gap-[12px] rounded-2xl border-none text-left cursor-pointer hover:bg-border-alpha-14 `,`h-full w-full overflow-y-auto overflow-x-hidden`,`find`,`reduce`,`week`,`#db2777`,`px-8 pt-[24px]`,`text-[18px] text-fuchsia-400`,`title`,`text-[14px] text-text-tertiary`,`text-[13px] text-text-secondary`,`12pm`,`grid grid-cols-2 sm:grid-cols-4 gap-[10px]`,`max`,`track`,`cover`,`half`,`600px`,`m-0 text-[14px] text-text-secondary`,`artists`,`minutes`,` day`,`h-[64px] w-[64px]`,`m-0 p-0 list-none flex flex-col gap-[2px]`,`slice`,`section`,`flex justify-between text-[10.5px] text-text-tertiary tabular-nums`,`truncate font-[600] text-text-primary `,`flex gap-[14px] overflow-x-auto pb-[4px]`,`#4f46e5`,` (peak)`,`ui.play_all`,`truncate text-[12.5px] tabular-nums text-text-secondary`,`ui.listening_time`,` hours total`,`flex h-full min-w-0 flex-1 items-end border-none bg-transparent p-0`,`#1 artist`,` minutes`,`ui.different_songs`,`!h-[34px] px-[16px] flex items-center gap-[6px] !text-[13px] !rounded-full`,`h-[28px] w-[28px] animate-spin rounded-full border-[3px] border-white/20 border-t-fuchsia-400`,`block w-full rounded-t-[4px] transition-colors `,`month`,`flex min-w-0 flex-col gap-[2px]`,`w-full`,`ui.period_4_weeks`,`truncate text-[12px] text-text-secondary`,`flex flex-col gap-[8px]`,`button`,`shrink-0 rounded-full bg-border-alpha-14 px-[8px] py-[3px] text-[11px] font-[600] text-text-secondary tabular-nums`,`day`,`absolute inset-0`,`flex flex-col gap-[4px]`,`ui.first_song_of_the_period`,`first`,`kd-page-title m-0 text-[32px] font-[800] tracking-tight text-text-primary`,`12am`,`bg-gradient-to-r from-fuchsia-600/25 to-transparent p-[12px]`,`absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/10`,`url`];return J=function(){return e},J()}
+function O(e,t){let n=S();return O=function(e,t){return e-=418,n[e]},O(e,t)}
+function S(){let e=`round(Friday(Morning starter(minutes(Unknown Artist(Monday(name:(size(sort(floor(length(cover(month(XPFfj(numeric(getDay(plays(All-day listener(Evening unwinder(Saturday(toLocaleDateString(half(s are your biggest day.(ceil(name(track(filter(Wednesday(Sunday(add(getHours(max(Thursday(map(now(playedDurationMs(slice(isFinite(Early bird(unknown(set(getMonth(You listen most around (indexOf(loops(fill(getTime(getDate(short(getFullYear(artists(url(Tuesday(values(order(skipped(from(loopCount(Night owl(AnhaK(get(year(2-digit(setHours(, and (byWeekday(byHour(listenedAt(skips(parse(Afternoon grinder(has`.split(`(`);return S=function(){return e},S()}
