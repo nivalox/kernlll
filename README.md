@@ -6,7 +6,7 @@ Kernlll is a patched version of Kernl that removes unwanted layout clutter, rest
 
 ### Settings & UI
 - **Dedicated `kernlll` Settings Tab:** Adds a new `kernlll` section and settings screen (`kernlll settings.`) directly inside the main Settings page, organized into **Application** and **Music** categories with a quick **Visit Github** link.
-- **Bring Back Old Banner Toggle:** Removes the redundant top `kernl` header bar by default to fix header spacing, while giving you a live toggle in `kernlll` settings to restore it anytime without restarting.
+- **Bring Back Banner Toggle:** Removes the redundant top `kernl` header bar by default to fix header spacing, while giving you a live toggle in `kernlll` settings to restore it anytime without restarting.
 - **Custom About Credits:** Adds `Patched By: nivalos` under the founder credits in the About screen.
 
 ### Music & Playback
