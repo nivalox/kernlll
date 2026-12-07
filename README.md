@@ -37,4 +37,4 @@ Kernlll is a patched version of Kernl that removes unwanted layout clutter, rest
   - Initial deobfuscated and runnable release of Kernl (`v1.0811`).
 
 ## Notes
-- **VirusTotal False Positive:** Because the patched APK is re-signed with a custom/MT Manager signing key rather than the original developer certificate, a single antivirus scanner on VirusTotal may flag the release as a heuristic spyware false positive.
+- **VirusTotal False Positive:** Because the patched APK is re-signed with the default MT Manager signing key rather than the original developer certificate, a single antivirus scanner on VirusTotal may flag the release as a heuristic spyware false positive.
